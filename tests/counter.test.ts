@@ -267,7 +267,7 @@ describe("test admin as a contract principal", () => {
       "proxy",
       `(define-public (set-cost (new-cost uint))
          (contract-call? '${simnet.deployer}.counter set-cost new-cost))`,
-      { clarityVersion: 5 },
+      { clarityVersion: 7 },
       simnet.deployer,
     );
     const proxy = `${simnet.deployer}.proxy`;
