@@ -31,7 +31,7 @@ plan:
       cost: 41510
       path: .cache/requirements/SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-deposit.clar
       clarity-version: 3
-    epoch: '3.0'
+    epoch: "3.0"
   - id: 1
     transactions:
     - transaction-type: contract-publish
@@ -40,5 +40,5 @@ plan:
       cost: 12750
       path: contracts/counter.clar
       anchor-block-only: true
-      clarity-version: 6
-    epoch: '4.0'
+      clarity-version: 7
+    epoch: "4.1"

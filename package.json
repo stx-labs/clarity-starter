@@ -8,18 +8,20 @@
   "scripts": {
     "test": "vitest run -- --costs",
     "test:reports": "vitest run -- --coverage --costs",
-    "test:watch": "chokidar \"unit-tests/**/*.ts\" \"contracts/**/*.clar\" -c \"npm t\""
+    "test:watch": "chokidar \"unit-tests/**/*.ts\" \"contracts/**/*.clar\" -c \"npm t\"",
+    "typegen": "stacks-kit typegen ./Clarinet.toml --out tests/contracts.ts"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@stacks/clarinet-sdk": "4.0.0",
+    "@stacks/clarinet-sdk": "4.3.0",
     "@stacks/transactions": "7.6.0",
     "chokidar-cli": "3.0.0",
-    "vitest": "5.0.5",
+    "vitest": "5.1.2",
     "vitest-environment-clarinet": "4.0.0"
   },
   "devDependencies": {
+    "@jannik-stacks/kit": "file:/tmp/kit-pack-yn1N/jannik-stacks-kit-0.1.0.tgz",
     "@types/node": "26.6.6"
   }
 }
